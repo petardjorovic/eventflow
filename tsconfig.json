@@ -56,6 +56,9 @@
     },
     {
       "path": "./libs/kafka/tsconfig.lib.json"
+    },
+    {
+      "path": "./apps/events-service/tsconfig.app.json"
     }
   ]
 }
